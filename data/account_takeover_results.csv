@@ -1,0 +1,5 @@
+Account_ID,Risk_Score,Risk_Level,Evidence
+ACC-1001,0,LOW,
+ACC-1002,100,HIGH,"New device login, Credential reset, New beneficiary added, Rapid outgoing transfer"
+ACC-1003,20,LOW,New device login
+ACC-1004,80,HIGH,"Credential reset, New beneficiary added, Rapid outgoing transfer"

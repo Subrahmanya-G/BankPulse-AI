@@ -1,0 +1,8 @@
+signal,before,after,verified_improvement_percent,verification_status,verification_type
+http_503_rate,15.45,10.81,30.03,IMPROVED,SIMULATED
+technical_failure_rate,13.11,9.83,25.02,IMPROVED,SIMULATED
+pending_transaction_rate,11.73,9.38,20.03,IMPROVED,SIMULATED
+status_check_requests,468.0,351.0,25.0,IMPROVED,SIMULATED
+api_latency_ms,522.49,365.74,30.0,IMPROVED,SIMULATED
+network_latency_ms,89.42,76.01,15.0,IMPROVED,SIMULATED
+server_cpu_percent,77.98,66.28,15.0,IMPROVED,SIMULATED

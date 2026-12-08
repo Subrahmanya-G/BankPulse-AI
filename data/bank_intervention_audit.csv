@@ -1,0 +1,6 @@
+Account,Risk_Score,Customer_Response,Employee,Decision,Timestamp
+ACC-1002,100,No response received,Sub,Approved: Temporary outgoing transaction restriction recommended for bank execution,2026-12-05T12:50:35.755118
+ACC-1002,100,No response received,Sub,Approved: Temporary outgoing transaction restriction recommended for bank execution,2026-12-05T13:02:39.241003
+ACC-1004,80,Not yet verified,sub,Approved: Temporary outgoing transaction restriction recommended for bank execution,2026-12-05T14:47:39.414358
+ACC-1004,80,Not yet verified,sun,Approved: Temporary outgoing transaction restriction recommended for bank execution,2026-12-05T18:01:50.457843
+ACC-1004,80,Not yet verified,sun,Approved: Temporary outgoing transaction restriction recommended for bank execution,2026-12-07T18:21:47.231070

@@ -1,0 +1,8 @@
+signal,description,baseline,observed,deviation_percent
+http_503_rate,HTTP 503 server errors,0.48,15.44,3117.71
+technical_failure_rate,High technical failure rate,1.25,13.11,949.2
+pending_transaction_rate,Increase in pending transactions,1.98,11.73,492.42
+status_check_requests,Excessive status-check API traffic,120.0,468.0,290.0
+api_latency_ms,High API response latency,179.49,522.49,191.1
+network_latency_ms,Network latency,45.27,89.42,97.51
+server_cpu_percent,High server CPU utilization,45.26,77.98,72.29

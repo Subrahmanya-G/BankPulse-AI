@@ -1,0 +1,12 @@
+Account_ID,Security_Event,Event_Type,Sequence
+ACC-1001,Normal Device Login,Normal,1
+ACC-1001,Regular Transaction,Normal,1
+ACC-1002,New Device Login,Suspicious,2
+ACC-1002,Credential Reset,Suspicious,3
+ACC-1002,New Beneficiary Added,Suspicious,4
+ACC-1002,Rapid Outgoing Transfer,Suspicious,5
+ACC-1003,New Device Login,Suspicious,1
+ACC-1003,Regular Transaction,Normal,2
+ACC-1004,Credential Reset,Suspicious,1
+ACC-1004,New Beneficiary Added,Suspicious,2
+ACC-1004,Rapid Outgoing Transfer,Suspicious,3
